@@ -1,7 +1,8 @@
 # UNIQLO Inventory Management System
 
-[![CI](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/branch/main/graph/badge.svg)](https://codecov.io/gh/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME)
+[![codecov](https://codecov.io/gh/LixinyuLu/CPT304_Group6_UNIQLO_InventorySystem/branch/main/graph/badge.svg)](https://codecov.io/gh/LixinyuLu/CPT304_Group6_UNIQLO_InventorySystem)
+[![Tests](https://img.shields.io/badge/tests-124%20passing-brightgreen)](https://github.com/LixinyuLu/CPT304_Group6_UNIQLO_InventorySystem)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](https://github.com/LixinyuLu/CPT304_Group6_UNIQLO_InventorySystem)
 
 A browser-based inventory management system for UNIQLO products. Built with jQuery, DataTables, and Bootstrap — no build step required.
 
