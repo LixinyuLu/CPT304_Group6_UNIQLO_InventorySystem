@@ -1,0 +1,195 @@
+ tr { height: 50px } 
+ 
+ th { 
+		border-top: 1px solid black;
+		border-bottom: 1px solid black !important;
+	}
+ 
+ input[type=search] { 
+		font-family: Nunito !important; 
+		font-size: calc(0.6vw + 0.6vh); 
+		height: 45px; 
+		width: 20vw; 
+		margin-bottom: 25px; 
+		margin-top: 5px; 
+		text-indent: 13px; 
+		border-radius: 12px !important;
+		
+ }
+ 
+ button.add_button {
+	 height: 44px;
+	 min-height: 44px;
+	 border-radius: 12px !important;
+	 font-family: Nunito !important; 
+	 font-size: calc(0.58vw + 0.58vh) !important; 
+	 width: auto; 
+	 color: black !important;
+	 font-weight: bold;
+	 border: solid 2px black !important;
+	 background-color: #ffffff !important;
+	 margin-right: 10px !important;
+	 padding-right: 25px !important;
+	 padding-left: 25px !important;
+	 background-image: none !important;
+	 -webkit-appearance: none !important;
+ }
+ 
+ button.data_button {
+	 height: 44px;
+	 min-height: 44px;
+	 border-radius: 12px !important;
+	 font-family: Nunito !important; 
+	 font-size: calc(0.58vw + 0.58vh) !important; 
+	 width: auto; 
+	 color: white !important;
+	 font-weight: bold;
+	 border: solid 2px black !important;
+	 background-color: black !important;
+	 margin-right: 10px !important;
+	 padding-right: 25px !important;
+	 padding-left: 25px !important;
+	 background-image: none !important;
+ }
+ 
+ button.data_button:hover {
+	 height: 44px;
+	 min-height: 44px;
+	 border-radius: 12px !important;
+	 font-family: Nunito !important; 
+	 font-size: calc(0.58vw + 0.58vh) !important; 
+	 width: auto; 
+	 color: white !important;
+	 font-weight: bold;
+	 border: solid 2px #595959 !important;
+	 background-color: #595959 !important;
+	 margin-right: 10px !important;
+	 padding-right: 25px !important;
+	 padding-left: 25px !important;
+	 background-image: none !important;
+ }
+ 
+ button.add_button:hover {
+	 height: 44px;
+	 min-height: 44px;
+	 border-radius: 12px !important;
+	 font-family: Nunito !important; 
+	 font-size: calc(0.58vw + 0.58vh) !important; 
+	 width: auto; 
+	 color: white !important;
+	 font-weight: bold;
+	 border: solid 2px #595959 !important;
+	 background-color: #595959 !important;
+	 margin-right: 10px !important;
+	 padding-right: 25px !important;
+	 padding-left: 25px !important;
+	 background-image: none !important;
+ }
+ 
+ button.modal_button {
+	 height: 44px;
+	 min-height: 44px;
+	 border-radius: 12px !important;
+	 font-family: Nunito !important; 
+	 font-size: calc(0.63vw + 0.63vh) !important; 
+	 width: auto; 
+	 color: white !important;
+	 font-weight: bold;
+	 border: solid 2px #e50012 !important;
+	 background-color: #e50012 !important;
+	 margin-right: 10px !important;
+	 padding-right: 25px !important;
+	 padding-left: 25px !important;
+	 background-image: none !important;
+ }
+ 
+ button.modal_button:hover {
+	 height: 44px;
+	 min-height: 44px;
+	 border-radius: 12px !important;
+	 font-family: Nunito !important; 
+	 font-size: calc(0.63vw + 0.63vh) !important; 
+	 width: auto; 
+	 color: white !important;
+	 font-weight: bold;
+	 border: solid 2px #9d000c !important;
+	 background-color: #9d000c !important;
+	 margin-right: 10px !important;
+	 padding-right: 25px !important;
+	 padding-left: 25px !important;
+	 background-image: none !important;
+ }
+
+ .menu_select_hover {
+  color: rgba(255,255,255,0.5) !important;
+  transition: 0.3s;
+ }
+
+ .menu_button:focus .square_bg {
+     color: rgba(255,255,255,0.5) !important;
+ }
+
+ .menu_button {
+	 min-width: 44px;
+	 min-height: 44px;
+	 display: inline-flex;
+	 align-items: center;
+	 justify-content: center;
+ }
+
+ .btn-close {
+	 min-width: 44px;
+	 min-height: 44px;
+ }
+
+ #myTable td.editor-edit,
+ #myTable td.editor-delete {
+	 min-width: 44px;
+	 min-height: 44px;
+	 cursor: pointer;
+ }
+
+ .form-control {
+	 min-height: 44px;
+ }
+.editor-action-button {
+	min-width: 44px;
+	min-height: 44px;
+	border: none;
+	background: transparent;
+	cursor: pointer;
+}
+
+table.dataTable thead th.sorting,
+table.dataTable thead th.sorting_asc,
+table.dataTable thead th.sorting_desc {
+    padding-right: 10px !important;   /* 收回右侧空间 */
+    padding-left: 26px !important;    /* 左侧留出箭头位置 */
+    position: relative;
+}
+
+table.dataTable thead th:before,
+table.dataTable thead th:after {
+    right: auto !important;           /* 取消默认右侧定位 */
+    left: 10px !important;             /* 箭头固定在左侧 */
+}
+
+/* 确保表头文字左对齐，不被箭头遮挡 */
+table.dataTable thead th {
+    text-align: left !important;
+}
+
+/* 隐藏 scrollY 模式下滚动体内的重复表头（列宽占位保留，视觉不可见，高度压缩为零） */
+.dataTables_scrollBody thead tr {
+    visibility: hidden;
+    height: 0;
+    line-height: 0;
+}
+.dataTables_scrollBody thead tr th {
+    height: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 0 !important;
+    border-top: none !important;
+    border-bottom: none !important;
+}
